@@ -1,0 +1,415 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anjal\\LibraryManagementSystems\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\repositories\\bookrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:repositories\\bookrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\repositories\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:repositories\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\services\\bookservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:services\\bookservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\services\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:services\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\controllers\\librarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:controllers\\librarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\repositories\\imemberrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:repositories\\imemberrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\services\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:services\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\services\\imemberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:services\\imemberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\services\\libraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:services\\libraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\repositories\\ilibraryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:repositories\\ilibraryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\services\\ilibraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:services\\ilibraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\repositories\\libraryrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:repositories\\libraryrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\repositories\\memberrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:repositories\\memberrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\librarymanagementsystems.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:librarymanagementsystems.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|c:\\users\\anjal\\librarymanagementsystems\\librarycontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{296DF8EF-4D3F-FA03-DB17-6DCCE2A495DB}|LibraryManagementSystems.csproj|solutionrelative:librarycontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Controllers\\BookController.cs",
+              "RelativeToolTip": "Controllers\\BookController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwBoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:28:32.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LibraryController.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Controllers\\LibraryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LibraryController.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Controllers\\LibraryController.cs",
+              "RelativeToolTip": "Controllers\\LibraryController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA1wDgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:20:52.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Library.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Library.cs",
+              "RelativeDocumentMoniker": "Library.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Library.cs",
+              "RelativeToolTip": "Library.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:24:24.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Member.cs",
+              "RelativeDocumentMoniker": "Member.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Member.cs",
+              "RelativeToolTip": "Member.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:23:49.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MemberController.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Controllers\\MemberController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MemberController.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Controllers\\MemberController.cs",
+              "RelativeToolTip": "Controllers\\MemberController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAYwDgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:40:48.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Services\\IBookService.cs",
+              "RelativeDocumentMoniker": "Services\\IBookService.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Services\\IBookService.cs",
+              "RelativeToolTip": "Services\\IBookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:53:03.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookService .cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Services\\BookService .cs",
+              "RelativeDocumentMoniker": "Services\\BookService .cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Services\\BookService .cs",
+              "RelativeToolTip": "Services\\BookService .cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswBAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:53:35.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IBookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Repositories\\IBookRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IBookRepository.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Repositories\\IBookRepository.cs",
+              "RelativeToolTip": "Repositories\\IBookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:33:43.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookRepository .cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Repositories\\BookRepository .cs",
+              "RelativeDocumentMoniker": "Repositories\\BookRepository .cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Repositories\\BookRepository .cs",
+              "RelativeToolTip": "Repositories\\BookRepository .cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA/wBUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:34:16.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IMemberRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Repositories\\IMemberRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IMemberRepository.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Repositories\\IMemberRepository.cs",
+              "RelativeToolTip": "Repositories\\IMemberRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:20:18.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ILibraryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Repositories\\ILibraryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ILibraryRepository.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Repositories\\ILibraryRepository.cs",
+              "RelativeToolTip": "Repositories\\ILibraryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:27:59.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ILibraryService.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Services\\ILibraryService.cs",
+              "RelativeDocumentMoniker": "Services\\ILibraryService.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Services\\ILibraryService.cs",
+              "RelativeToolTip": "Services\\ILibraryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:29:05.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IMemberService.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Services\\IMemberService.cs",
+              "RelativeDocumentMoniker": "Services\\IMemberService.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Services\\IMemberService.cs",
+              "RelativeToolTip": "Services\\IMemberService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:21:46.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LibraryService.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Services\\LibraryService.cs",
+              "RelativeDocumentMoniker": "Services\\LibraryService.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Services\\LibraryService.cs",
+              "RelativeToolTip": "Services\\LibraryService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAIA2wCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:29:31.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MemberService.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Services\\MemberService.cs",
+              "RelativeDocumentMoniker": "Services\\MemberService.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Services\\MemberService.cs",
+              "RelativeToolTip": "Services\\MemberService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAIA2wB4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:22:19.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LibraryRepository .cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Repositories\\LibraryRepository .cs",
+              "RelativeDocumentMoniker": "Repositories\\LibraryRepository .cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Repositories\\LibraryRepository .cs",
+              "RelativeToolTip": "Repositories\\LibraryRepository .cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwFsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:28:32.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Book.cs",
+              "RelativeDocumentMoniker": "Book.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Book.cs",
+              "RelativeToolTip": "Book.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:23:07.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MemberRepository .cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Repositories\\MemberRepository .cs",
+              "RelativeDocumentMoniker": "Repositories\\MemberRepository .cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Repositories\\MemberRepository .cs",
+              "RelativeToolTip": "Repositories\\MemberRepository .cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwFAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:20:41.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:26:29.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T11:48:53.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T09:30:29.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LibraryManagementSystems",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\LibraryManagementSystems.csproj",
+              "RelativeDocumentMoniker": "LibraryManagementSystems.csproj",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\LibraryManagementSystems.csproj",
+              "RelativeToolTip": "LibraryManagementSystems.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-06T10:32:57.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LibraryContext .cs",
+              "DocumentMoniker": "C:\\Users\\anjal\\LibraryManagementSystems\\LibraryContext .cs",
+              "RelativeDocumentMoniker": "LibraryContext .cs",
+              "ToolTip": "C:\\Users\\anjal\\LibraryManagementSystems\\LibraryContext .cs",
+              "RelativeToolTip": "LibraryContext .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:25:14.19Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
